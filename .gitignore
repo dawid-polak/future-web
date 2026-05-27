@@ -1,0 +1,33 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Nuxt / build artefakty
+.nuxt/
+.output/
+.nitro/
+.cache/
+dist/
+
+# Środowisko (sekrety)
+.env
+.env.local
+.env.*.local
+
+# IDE / edytory
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logi
+*.log
+logs/
