@@ -1,0 +1,24 @@
+{
+  "name": "future-web",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Fabryka odświeżeń stron internetowych — Nuxt 3 + AI",
+  "type": "module",
+  "engines": {
+    "node": ">=22.0.0",
+    "pnpm": ">=9.0.0"
+  },
+  "scripts": {
+    "fw": "pnpm --filter @future-web/pipeline cli",
+    "template:dev": "pnpm --filter @future-web/template-local-business dev",
+    "template:build": "pnpm --filter @future-web/template-local-business build"
+  },
+  "packageManager": "pnpm@9.15.0",
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "better-sqlite3",
+      "@parcel/watcher",
+      "esbuild"
+    ]
+  }
+}
