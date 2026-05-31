@@ -1,0 +1,91 @@
+{
+  "source_url": "https://zatokagondoli.pl/",
+  "scraped_at": "2026-05-31T20:00:00.000Z",
+  "scraper": "manual",
+  "pages": [
+    {
+      "url": "https://zatokagondoli.pl/",
+      "path": "/",
+      "title": "Zatoka Gondoli",
+      "description": "Wypożyczalnia sprzętu wodnego we Wrocławiu — kajaki, motorówki, rowery wodne.",
+      "markdown": "# Zatoka Gondoli\n\n## Spokojny relaks czy odrobina szaleństwa?\n\nZatoka Gondoli to wypożyczalnia sprzętu pływającego we Wrocławiu. U nas wypożyczysz kajaki, motorówki i rowery wodne — wszystko na malowniczej Odrze.\n\n### Nasza oferta\n\n- **Kajaki** — idealne na spokojną wycieczkę z rodziną\n- **Motorówki** — dla tych, którzy lubią szybsze tempo\n- **Rowery wodne** — bezpieczna zabawa dla każdego\n\n### Liczby\n\n- 50 kajaków\n- 5 motorówek eco\n- 15 motorówek\n- 10 rowerów wodnych\n\n### O nas\n\nDziałamy nad Odrą od kilku lat. Otwarci jesteśmy w sezonie codziennie. Nie prowadzimy rezerwacji — wystarczy przyjść.\n\nZobacz mapę gdzie można pływać.",
+      "meta": {
+        "ogImage": "https://zatokagondoli.pl/og-image.jpg",
+        "sourceURL": "https://zatokagondoli.pl/"
+      },
+      "links": [
+        "https://zatokagondoli.pl/kajaki",
+        "https://zatokagondoli.pl/motorowki",
+        "https://zatokagondoli.pl/rowery-wodne",
+        "https://zatokagondoli.pl/kontakt"
+      ],
+      "images": []
+    },
+    {
+      "url": "https://zatokagondoli.pl/kajaki",
+      "path": "/kajaki",
+      "title": "Kajaki",
+      "description": "Wypożyczalnia kajaków na Odrze we Wrocławiu.",
+      "markdown": "# Kajaki\n\nMamy 50 kajaków różnego typu. Wszystkie sprawdzone, bezpieczne, z kamizelkami.\n\n## Dla kogo\n\n- Kajaki rodzinne 2-osobowe\n- Kajaki single dla osób preferujących solo\n- Kajaki turystyczne dla dłuższych wypraw\n\n## Cena\n\nCena uzależniona od czasu wypożyczenia. Szczegóły na miejscu.\n\n## Bezpieczeństwo\n\nKamizelki ratunkowe wliczone w cenę. Wymagamy kasku przy spływie na trasach o większej prędkości nurtu.",
+      "meta": {
+        "sourceURL": "https://zatokagondoli.pl/kajaki"
+      },
+      "images": []
+    },
+    {
+      "url": "https://zatokagondoli.pl/motorowki",
+      "path": "/motorowki",
+      "title": "Motorówki",
+      "description": "Wypożyczalnia motorówek — 5 modeli do wyboru.",
+      "markdown": "# Motorówki\n\nMamy 15 motorówek w 5 modelach. Wszystkie z patentem nie wymagającym uprawnień.\n\n## Modele\n\n- Quicksilver 555 Cabin\n- Mariah Z 252\n- Bayliner 175\n- Searay 190\n- Bowrider 17\n\nKażdy model ma własną stronę z pełną specyfikacją.\n\n## Eco motorówki\n\nMamy też 5 motorówek elektrycznych — ciche, ekologiczne, idealne dla rezerwatów.",
+      "meta": {
+        "sourceURL": "https://zatokagondoli.pl/motorowki"
+      },
+      "images": []
+    },
+    {
+      "url": "https://zatokagondoli.pl/motorowki/quicksilver-555",
+      "path": "/motorowki/quicksilver-555",
+      "title": "Quicksilver 555 Cabin",
+      "description": "Motorówka kabinowa Quicksilver 555.",
+      "markdown": "# Quicksilver 555 Cabin\n\nKomfortowa motorówka kabinowa dla rodziny. Idealna na dłuższy rejs.\n\n## Specyfikacja\n\n- Długość: 5.55 m\n- Silnik: 60 KM\n- Pojemność: 6 osób\n- Kabina: tak\n\n## Cena wypożyczenia\n\nUstalana na miejscu. Płatność gotówką lub kartą.",
+      "meta": {
+        "sourceURL": "https://zatokagondoli.pl/motorowki/quicksilver-555"
+      },
+      "images": []
+    },
+    {
+      "url": "https://zatokagondoli.pl/motorowki/mariah-z-252",
+      "path": "/motorowki/mariah-z-252",
+      "title": "Mariah Z 252",
+      "description": "Motorówka Mariah Z 252.",
+      "markdown": "# Mariah Z 252\n\nDuża motorówka rekreacyjna, idealna na całodniowe wycieczki.\n\n## Specyfikacja\n\n- Długość: 7.6 m\n- Silnik: 250 KM\n- Pojemność: 8 osób\n- Wyposażenie: sound system, lodówka\n\n## Cena\n\nNajwyższa cena z naszej floty. Wszystkie szczegóły na miejscu.",
+      "meta": {
+        "sourceURL": "https://zatokagondoli.pl/motorowki/mariah-z-252"
+      },
+      "images": []
+    },
+    {
+      "url": "https://zatokagondoli.pl/rowery-wodne",
+      "path": "/rowery-wodne",
+      "title": "Rowery wodne",
+      "description": "Wypożyczalnia rowerów wodnych.",
+      "markdown": "# Rowery wodne\n\n10 rowerów wodnych w cenie najprzystępniejszej z całej naszej floty.\n\n## Dla kogo\n\nIdealne dla rodzin z dziećmi, par i osób które chcą spokojnego relaksu na wodzie. Stabilne, bezpieczne, łatwe w obsłudze.\n\n## Cena\n\nCena za godzinę. Bez limitu osób (do limitu wagi).",
+      "meta": {
+        "sourceURL": "https://zatokagondoli.pl/rowery-wodne"
+      },
+      "images": []
+    },
+    {
+      "url": "https://zatokagondoli.pl/kontakt",
+      "path": "/kontakt",
+      "title": "Kontakt",
+      "description": "Skontaktuj się z nami.",
+      "markdown": "# Kontakt\n\nZatoka Gondoli\n\nul. Purkyniego 9\n50-155 Wrocław\n\nTelefon: 737 180 888\nEmail: zatoka@zatokagondoli.pl\n\n## Godziny otwarcia\n\nDziałamy w sezonie codziennie.\n\nNie prowadzimy rezerwacji — wystarczy przyjść.\n\n## Znajdziesz nas\n\nNad Odrą, w centrum Wrocławia. Szczegóły na mapie.",
+      "meta": {
+        "sourceURL": "https://zatokagondoli.pl/kontakt"
+      },
+      "images": []
+    }
+  ]
+}
