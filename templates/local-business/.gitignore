@@ -1,0 +1,20 @@
+# Nuxt build & runtime
+node_modules/
+.nuxt/
+.output/
+.nitro/
+.cache/
+dist/
+
+# @nuxt/content lokalna SQLite
+.data/
+
+# Env (sekrety)
+.env
+.env.local
+.env.*.local
+
+# macOS / IDE
+.DS_Store
+.idea/
+.vscode/

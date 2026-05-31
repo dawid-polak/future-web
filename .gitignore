@@ -16,6 +16,7 @@ pnpm-debug.log*
 .output/
 .nitro/
 .cache/
+.data/
 dist/
 
 # Środowisko (sekrety)
